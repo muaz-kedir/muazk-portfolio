@@ -3,17 +3,17 @@ import type { Dictionary } from "../types";
 /** Afaan Oromoo interface dictionary. */
 export const or: Dictionary = {
   meta: {
-    siteTitle: "Mukti — Engineerii, Developer guutuu",
+    siteTitle: "</Muaz> — Engineerii, Developer guutuu",
     siteDescription:
-      "Mukti injinerii, full-stack developer dhaabbataa kutaa daawwataa fi mobaailii qabu. Pirojektoota, dhaabbilee, karaa walqixaawee daawwatu.",
+      "</Muaz> injinerii, full-stack developer dhaabbataa kutaa daawwataa fi mobaailii qabu. Pirojektoota, dhaabbilee, karaa walqixaawee daawwatu.",
     ogDescription:
       "Kutaa dijitaalii raa qabxii dhuguu danda'u. Pirojektoota, dhaabbilee, karaa walqixaawee daawwatu.",
     projects: "Pirojektoota",
     projectsDescription:
-      "Pirojektoota maxxame Mukti itti argadhu, kutaa daawwataa fi mobaailii kennaa waliin, kensa hojii waliin.",
+      "Pirojektoota maxxame </Muaz> itti argadhu, kutaa daawwataa fi mobaailii kennaa waliin, kensa hojii waliin.",
     contact: "Qooqaa",
     contactDescription:
-      "Mukti qabiyyee injinerii, internship, pirojektoota freelance yoo ta'e, waliin hojjeessuu qabsi.",
+      "</Muaz> qabiyyee injinerii, internship, pirojektoota freelance yoo ta'e, waliin hojjeessuu qabsi.",
     privacy: "Sirri",
     privacyDescription:
       "Pirojektootichi qabiyyee kee yoo kan qabu, erga qooqaa kee akkasi.",
@@ -188,17 +188,17 @@ export const or: Dictionary = {
       "Hojii guutuu, internship, pirojektoota freelance qophaa'uu. Hojii irra 24 saati keessatti daawwuu.",
   },
   assistant: {
-    title: "Mukti AI",
-    subtitle: "Gargaaraa Portfolio Mukti",
-    open: "Mukti AI waliin haasa'i",
+    title: "</Muaz> AI",
+    subtitle: "Gargaaraa Portfolio </Muaz>",
+    open: "</Muaz> AI waliin haasa'i",
     close: "Haasa'icha cufi",
-    panelLabel: "Gargaaraa portfolio Mukti AI",
+    panelLabel: "Gargaaraa portfolio </Muaz> AI",
     welcome:
-      "Akkam! Ani gargaaraa portfolio Mukti ti. Waa'ee dandeettii, pirojektoota, barnoota, muuxannoo ykn odeeffannoo portfolio irratti tarreeffame kamiyyuu na gaafadhu.",
-    inputLabel: "Mukti AI gaaffii gaafadhu",
+      "Akkam! Ani gargaaraa portfolio </Muaz> ti. Waa'ee dandeettii, pirojektoota, barnoota, muuxannoo ykn odeeffannoo portfolio irratti tarreeffame kamiyyuu na gaafadhu.",
+    inputLabel: "</Muaz> AI gaaffii gaafadhu",
     placeholder: "Dandeettii, pirojektoota ykn muuxannoo gaafadhu…",
     send: "Ergaa ergi",
-    thinking: "Mukti AI yaadaa jira",
+    thinking: "</Muaz> AI yaadaa jira",
     responseError: "Deebii argachuu hin dandeenye. Yeroo muraasa booda irra deebi'i.",
     quickAnswerLabel: "Odeeffannoo portfolio maxxanfame irratti hundaa'e · deebii saffisaa",
     portfolioUnavailable:
@@ -206,7 +206,7 @@ export const or: Dictionary = {
     rateLimited: "Amma gaaffii baay'ee. Sekondii {seconds} booda irra deebi'i.",
     suggestionsLabel: "Gaaffilee gorfaman",
     suggestions: {
-      who: "Mukti eenyu?",
+      who: "</Muaz> eenyu?",
       technologies: "Teeknooloojiiwwan akkamii fayyadama?",
       projects: "Waa'ee pirojektoota isaa natti himi.",
       strongest: "Damee misoomaa isa cimaa maali?",
@@ -239,7 +239,7 @@ export const or: Dictionary = {
       "Kootii qooqaa yoo kennuuf, maqaa kee, iimayilii kee, ga'aan, unummee, ergaa kee daatabase kee ammaa qabsiamee jira, in ergaa kee akkaatuu deebisuuf. Kootiin kana dhufu ergaan hundaa dhufuun argamaa.",
     assistantTitle: "Gargaaraa AI portfolio",
     assistantBody:
-      "Gaaffileen gargaaraa portfolio Mukti'itti ergaman odeeffannoo maxxanfame keessatti odeeffannoo walqabatu argachuuf fayyadu. Portfolio haasa'icha hin kuusu.",
+      "Gaaffileen gargaaraa portfolio </Muaz>'itti ergaman odeeffannoo maxxanfame keessatti odeeffannoo walqabatu argachuuf fayyadu. Portfolio haasa'icha hin kuusu.",
     emailTitle: "Iimayilii dabarsuu",
     emailBody:
       "Dabarsuu iimayilii yoo qabsiamee, ergaa kee iimayilii kee abbaa ta'e ni dabarfama. Ergaa dhugaa dhufuun ergaa dhugamee seenaa.",
@@ -316,7 +316,7 @@ export const or: Dictionary = {
   },
   admin: {
     shell: {
-      brand: "Mukti CMS",
+      brand: "</Muaz> CMS",
       viewLiveSite: "Kootii kan dhaabbataa daawwatu",
       signOut: "Baaxa",
       signingOut: "Baafuumaa…",

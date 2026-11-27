@@ -189,17 +189,17 @@ export const am: Dictionary = {
       "ለሙሉ ጊዜ ሥራ፣ ኢንተርንሽፕና የፍሪላንስ ፕሮጀክቶች እንቀንቀላለሁ። በመሰረት 24 ሰዓት ውስጥ መልስ እሰጣለሁ።",
   },
   assistant: {
-    title: "Mukti AI",
+    title: "</Muaz> AI",
     subtitle: "የሙክቲ ፖርትፎሊዮ ረዳት",
-    open: "ከ Mukti AI ጋር ይወያዩ",
+    open: "ከ </Muaz> AI ጋር ይወያዩ",
     close: "ውይይቱን ዝጋ",
     panelLabel: "የሙክቲ AI ፖርትፎሊዮ ረዳት",
     welcome:
       "ሰላም! እኔ የሙክቲ ፖርትፎሊዮ ረዳት ነኝ። ስለ ክህሎቶቹ፣ ፕሮጀክቶቹ፣ ትምህርቱ፣ ልምዱ ወይም በፖርትፎሊዮው ስለተዘረዘረ ማንኛውም ነገር ይጠይቁኝ።",
-    inputLabel: "ለMukti AI ጥያቄ ይጠይቁ",
+    inputLabel: "ለ</Muaz> AI ጥያቄ ይጠይቁ",
     placeholder: "ስለ ክህሎቶች፣ ፕሮጀክቶች ወይም ልምድ ይጠይቁ…",
     send: "መልእክት ይላኩ",
-    thinking: "Mukti AI በማሰብ ላይ ነው",
+    thinking: "</Muaz> AI በማሰብ ላይ ነው",
     responseError: "መልስ ማግኘት አልቻልኩም። ቆይተው እንደገና ይሞክሩ።",
     quickAnswerLabel: "በታተመው ፖርትፎሊዮ መሠረት · ፈጣን መልስ",
     portfolioUnavailable:
@@ -240,7 +240,7 @@ export const am: Dictionary = {
       "የግንኙነት ቅጽን ሲያስገቡ፣ ስምዎ፣ የኢሜይል አድራሻዎ፣ የጥያቄ አይነት፣ ወረጃና መልክትዎ በድረ-ገጹ ዳታቤዝ በደህንነት ተቀምጧል ይህም ባለቤት መልክትዎን በመንቀብና በመመልስ እንዲችል ይቻላል። እነዚህ ማስገቢያዎች በፍጹም በሰው አይታዩም።",
     assistantTitle: "የAI ፖርትፎሊዮ ረዳት",
     assistantBody:
-      "ለMukti ፖርትፎሊዮ ረዳት የሚላኩ ጥያቄዎች በታተመው የፖርትፎሊዮ መረጃ ውስጥ ተዛማጅ ዝርዝሮችን ለማግኘት ይጠቅማሉ። ፖርትፎሊዮው የውይይት ታሪክን አያስቀምጥም።",
+      "ለ</Muaz> ፖርትፎሊዮ ረዳት የሚላኩ ጥያቄዎች በታተመው የፖርትፎሊዮ መረጃ ውስጥ ተዛማጅ ዝርዝሮችን ለማግኘት ይጠቅማሉ። ፖርትፎሊዮው የውይይት ታሪክን አያስቀምጥም።",
     emailTitle: "የኢሜይል ስርጭት",
     emailBody:
       "የኢሜይል ስርጭት ከተዋቀረ የመልክትዎ በኢሜይል ወደ ባለቤቱ እንዲላክ ይችላል። የኢሜይል አገልግሎት ያረጋገጠው በስተቀር መልክት ተደርሷል ብለ አይታወቅም።",
@@ -317,7 +317,7 @@ export const am: Dictionary = {
   },
   admin: {
     shell: {
-      brand: "የMukti CMS",
+      brand: "የ</Muaz> CMS",
       viewLiveSite: "የቀጥታ ድረ-ገጹን ይመልከቱ",
       signOut: "ውጣ",
       signingOut: "በመውጣት ላይ…",

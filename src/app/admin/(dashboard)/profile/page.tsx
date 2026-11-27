@@ -29,7 +29,7 @@ export default async function AdminProfilePage() {
   ]);
 
   const initial = {
-    name: profile?.name ?? "Mukti",
+    name: profile?.name ?? "</Muaz>",
     title: profile?.title ?? null,
     eyebrow: profile?.eyebrow ?? null,
     heroHeadline: profile?.heroHeadline ?? null,

@@ -67,7 +67,12 @@ export async function uploadMedia(formData: FormData): Promise<MediaResult> {
       url = `/api/media/private/${media.id}`;
       await prisma.media.update({ where: { id: media.id }, data: { url } });
     }
+    if (category === "PROFILE") {
+      await prisma.profile.updateMany({ data: { profileImageId: media.id } });
+      updateTag("profile");
+    }
     revalidatePath("/admin/media");
+    revalidatePath("/", "layout");
     return {
       ok: true,
       media: {

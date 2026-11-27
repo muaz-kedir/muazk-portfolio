@@ -33,11 +33,11 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(siteUrl),
     title: {
       default: dict.meta.siteTitle,
-      template: "%s — Mukti",
+      template: "%s — </Muaz>",
     },
     description: dict.meta.siteDescription,
     keywords: [
-      "Mukti",
+      "</Muaz>",
       "software engineer",
       "full-stack developer",
       "web development",
@@ -45,7 +45,7 @@ export async function generateMetadata(): Promise<Metadata> {
       "Next.js",
       "Flutter",
     ],
-    authors: [{ name: "Mukti" }],
+    authors: [{ name: "</Muaz>" }],
     openGraph: {
       type: "website",
       url: siteUrl,

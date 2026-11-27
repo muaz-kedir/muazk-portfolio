@@ -1,4 +1,4 @@
-# Deploying Mukti Portfolio + CMS
+# Deploying </Muaz> Portfolio + CMS
 
 This guide covers how to deploy the app (Next.js 16 + Prisma 7 + PostgreSQL) and how
 to manage every image the site needs once it is live.

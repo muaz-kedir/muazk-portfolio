@@ -1,4 +1,4 @@
-# Mukti — Premium Developer Portfolio & Admin CMS
+# </Muaz> — Premium Developer Portfolio & Admin CMS
 
 A production-ready personal portfolio website with a full private admin dashboard, built with Next.js 16, TypeScript, Tailwind CSS v4, PostgreSQL, and Prisma ORM.
 
@@ -295,4 +295,4 @@ Everything about the public portfolio is editable from the admin dashboard at `/
 
 ## License
 
-MIT — built and owned by Mukti.
+MIT — built and owned by </Muaz>.

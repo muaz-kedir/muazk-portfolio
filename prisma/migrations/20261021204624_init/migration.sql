@@ -40,7 +40,7 @@ CREATE TABLE "Media" (
 -- CreateTable
 CREATE TABLE "Profile" (
     "id" TEXT NOT NULL,
-    "name" TEXT NOT NULL DEFAULT 'Mukti',
+    "name" TEXT NOT NULL DEFAULT '</Muaz>',
     "title" TEXT NOT NULL DEFAULT 'Software Engineer | Full-Stack Developer',
     "eyebrow" TEXT NOT NULL DEFAULT 'SOFTWARE ENGINEER & DEVELOPER',
     "heroHeadline" TEXT NOT NULL DEFAULT 'Building Digital Products That Solve Real Problems.',
@@ -174,7 +174,7 @@ CREATE TABLE "ContactMessage" (
 -- CreateTable
 CREATE TABLE "SiteSettings" (
     "id" TEXT NOT NULL,
-    "siteTitle" TEXT NOT NULL DEFAULT 'Mukti — Software Engineer',
+    "siteTitle" TEXT NOT NULL DEFAULT '</Muaz> — Software Engineer',
     "metaDescription" TEXT,
     "favicon" TEXT,
     "footerContent" TEXT,

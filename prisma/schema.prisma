@@ -1,4 +1,4 @@
-// Mukti Portfolio + CMS — Prisma schema (PostgreSQL)
+// </Muaz> Portfolio + CMS — Prisma schema (PostgreSQL)
 // Docs: https://pris.ly/d/prisma-schema
 
 generator client {
@@ -87,7 +87,7 @@ model Media {
 
 model Profile {
   id              String   @id @default(cuid())
-  name            String   @default("Mukti")
+  name            String   @default("</Muaz>")
   title           String   @default("Software Engineer | Full-Stack Developer")
   eyebrow         String   @default("SOFTWARE ENGINEER & DEVELOPER")
   heroHeadline    String   @default("Building Digital Products That Solve Real Problems.")
@@ -278,7 +278,7 @@ model ContactMessage {
 
 model SiteSettings {
   id            String   @id @default(cuid())
-  siteTitle     String   @default("Mukti — Software Engineer")
+  siteTitle     String   @default("</Muaz> — Software Engineer")
   metaDescription String?
   favicon       String?
   footerContent String?

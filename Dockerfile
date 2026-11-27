@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # ---------------------------------------------------------------------------
-# Mukti Portfolio + CMS — production image
+# </Muaz> Portfolio + CMS — production image
 #
 #   docker build -t portifol .
 #   docker run -p 3000:3000 --env-file .env portifol

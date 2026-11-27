@@ -5,17 +5,17 @@
  */
 export const en = {
   meta: {
-    siteTitle: "Mukti — Software Engineer & Full-Stack Developer",
+    siteTitle: "</Muaz> — Software Engineer & Full-Stack Developer",
     siteDescription:
-      "Mukti is a software engineer and full-stack developer building web and mobile applications. Explore projects, skills, and ways to collaborate.",
+      "</Muaz> is a software engineer and full-stack developer building web and mobile applications. Explore projects, skills, and ways to collaborate.",
     ogDescription:
       "Building digital products that solve real problems. Explore projects, skills, and ways to collaborate.",
     projects: "Projects",
     projectsDescription:
-      "Browse published software projects by Mukti, including web and mobile applications with case studies.",
+      "Browse published software projects by </Muaz>, including web and mobile applications with case studies.",
     contact: "Contact",
     contactDescription:
-      "Get in touch with Mukti about software engineering roles, internships, freelance projects, or collaborations.",
+      "Get in touch with </Muaz> about software engineering roles, internships, freelance projects, or collaborations.",
     privacy: "Privacy",
     privacyDescription:
       "How this portfolio handles your data and contact submissions.",
@@ -192,17 +192,17 @@ export const en = {
       "Open to full-time roles, internships, and freelance projects. Typically reply within 24h.",
   },
   assistant: {
-    title: "Mukti AI",
-    subtitle: "Mukti's Portfolio Assistant",
-    open: "Chat with Mukti AI",
+    title: "</Muaz> AI",
+    subtitle: "</Muaz>'s Portfolio Assistant",
+    open: "Chat with </Muaz> AI",
     close: "Close chat",
-    panelLabel: "Mukti AI portfolio assistant",
+    panelLabel: "</Muaz> AI portfolio assistant",
     welcome:
-      "Hi! I'm Mukti's portfolio assistant. Ask me about his skills, projects, education, experience, or anything listed on this portfolio.",
-    inputLabel: "Ask Mukti AI a question",
+      "Hi! I'm </Muaz>'s portfolio assistant. Ask me about his skills, projects, education, experience, or anything listed on this portfolio.",
+    inputLabel: "Ask </Muaz> AI a question",
     placeholder: "Ask about skills, projects, or experience…",
     send: "Send message",
-    thinking: "Mukti AI is thinking",
+    thinking: "</Muaz> AI is thinking",
     responseError:
       "I couldn't get a response. Please try again in a moment.",
     quickAnswerLabel: "Based on published portfolio · instant answer",
@@ -212,7 +212,7 @@ export const en = {
       "Too many questions just now. Please try again in {seconds} seconds.",
     suggestionsLabel: "Suggested questions",
     suggestions: {
-      who: "Who is Mukti?",
+      who: "Who is </Muaz>?",
       technologies: "What technologies does he use?",
       projects: "Tell me about his projects.",
       strongest: "What is his strongest area of development?",
@@ -245,7 +245,7 @@ export const en = {
       "When you submit the contact form, your name, email address, inquiry type, subject, and message are stored securely in the site's database so the site owner can read and reply to your message. These submissions are never shown publicly.",
     assistantTitle: "AI portfolio assistant",
     assistantBody:
-      "Questions sent to Mukti's portfolio assistant are used to find relevant details in published portfolio information. The portfolio does not save chat conversations.",
+      "Questions sent to </Muaz>'s portfolio assistant are used to find relevant details in published portfolio information. The portfolio does not save chat conversations.",
     emailTitle: "Email delivery",
     emailBody:
       "If email delivery is configured, your message may also be forwarded to the site owner by email. No message is ever claimed to be delivered unless the email provider confirms it.",
@@ -324,7 +324,7 @@ export const en = {
   },
   admin: {
     shell: {
-      brand: "Mukti CMS",
+      brand: "</Muaz> CMS",
       viewLiveSite: "View live site",
       signOut: "Sign out",
       signingOut: "Signing out…",

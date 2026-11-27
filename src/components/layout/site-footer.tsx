@@ -33,7 +33,7 @@ export async function SiteFooter() {
   const email = profile?.publicEmail || settings?.contactEmail || undefined;
   const footerText =
     settings?.footerContent ||
-    `© ${new Date().getFullYear()} Mukti. ${t("footer.rights")}`;
+    `© ${new Date().getFullYear()} </Muaz>. ${t("footer.rights")}`;
 
   return (
     <footer className="relative mt-24 overflow-hidden border-t border-border-subtle/60">
@@ -61,7 +61,7 @@ export async function SiteFooter() {
               <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-accent/25 bg-accent/15 text-accent shadow-[0_0_18px_rgb(var(--accent-rgb)/0.25)] transition-all duration-300 group-hover:scale-105 group-hover:bg-accent/25 group-hover:shadow-[0_0_26px_rgb(var(--accent-rgb)/0.45)]">
                 <Icon name="Sparkles" className="h-4 w-4" />
               </span>
-              <span className="text-gradient">Mukti</span>
+              <span className="text-gradient">{"</Muaz>"}</span>
             </Link>
             <p className="mt-4 text-sm leading-6 text-muted">
               {profile?.title || "Software Engineer & Full-Stack Developer"}

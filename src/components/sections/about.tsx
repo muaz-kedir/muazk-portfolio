@@ -180,7 +180,7 @@ export async function About({
                       <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
                     </span>
                     <span className="text-xs font-semibold text-content">
-                      {profile.name || "Mukti"}
+                      {profile.name || "</Muaz>"}
                     </span>
                   </div>
                   <span className="font-mono text-[10px] text-accent-2 font-medium tracking-wide">
@@ -200,7 +200,7 @@ export async function About({
               </span>
               <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-content sm:text-4xl lg:text-5xl">
                 {t("about.titleLead")}{" "}
-                <span className="text-gradient">{profile.name || "Mukti"}</span>
+                <span className="text-gradient">{profile.name || "</Muaz>"}</span>
               </h2>
               {hasBio && (
                 <p className="mt-6 max-w-xl border-l-2 border-accent/40 pl-5 text-base leading-8 text-muted sm:text-lg sm:leading-9">

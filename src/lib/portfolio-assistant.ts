@@ -252,8 +252,8 @@ export function getPortfolioQuickAnswer(
     return profile.openToWork === undefined
       ? `${answerLabel} availability is not specified. See [contact](/contact).`
       : profile.openToWork
-        ? `${answerLabel} Mukti is listed as available for work. See [contact](/contact).`
-        : `${answerLabel} Mukti is not currently listed as available for work. See [contact](/contact).`;
+        ? `${answerLabel} </Muaz> is listed as available for work. See [contact](/contact).`
+        : `${answerLabel} </Muaz> is not currently listed as available for work. See [contact](/contact).`;
   }
 
   if (/\b(service|services|hire|freelance|offer|offers)\b/.test(query)) {
@@ -269,7 +269,7 @@ export function getPortfolioQuickAnswer(
               .join(": ")
           )
           .join("\n")}\n\nContact: /contact`
-      : `${answerLabel} no services are currently listed. You can still [contact Mukti](/contact).`;
+      : `${answerLabel} no services are currently listed. You can still [contact </Muaz>](/contact).`;
   }
 
   const terms = [...new Set(
@@ -348,7 +348,7 @@ export function getPortfolioQuickAnswer(
       `Projects: ${projects.map((project) => project.title).filter(Boolean).join(", ")}.`,
   ].filter((detail): detail is string => typeof detail === "string");
 
-  return `That specific detail is not listed in Mukti's portfolio. ${overview.join(" ")}\n\nExplore [skills](/#skills), [projects](/projects), [experience](/#experience), or [contact](/contact).`;
+  return `That specific detail is not listed in </Muaz>'s portfolio. ${overview.join(" ")}\n\nExplore [skills](/#skills), [projects](/projects), [experience](/#experience), or [contact](/contact).`;
 }
 
 const COMMON_QUERY_WORDS = new Set([

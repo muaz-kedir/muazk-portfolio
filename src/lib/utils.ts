@@ -52,7 +52,7 @@ export function truncate(value: string, max: number): string {
   return `${value.slice(0, max - 1).trimEnd()}…`;
 }
 
-/** Initials from a name, e.g. "Mukti" -> "M". */
+/** Initials from a name, e.g. "</Muaz>" -> "M". */
 export function initials(name: string): string {
   return name
     .split(" ")

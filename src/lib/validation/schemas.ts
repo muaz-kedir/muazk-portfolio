@@ -155,7 +155,7 @@ export type StatisticInput = z.infer<typeof statisticSchema>;
 // --- Profile ---------------------------------------------------------------
 
 export const profileSchema = z.object({
-  name: z.string().trim().min(1).max(80).default("Mukti"),
+  name: z.string().trim().min(1).max(80).default("</Muaz>"),
   title: z.string().trim().max(120).optional().or(z.literal("")).transform((v) => v || undefined),
   eyebrow: z.string().trim().max(120).optional().or(z.literal("")).transform((v) => v || undefined),
   heroHeadline: z.string().trim().max(200).optional().or(z.literal("")).transform((v) => v || undefined),
@@ -181,7 +181,7 @@ export type ProfileInput = z.infer<typeof profileSchema>;
 // --- Site settings ---------------------------------------------------------
 
 export const settingsSchema = z.object({
-  siteTitle: z.string().trim().min(1).max(120).default("Mukti — Software Engineer"),
+  siteTitle: z.string().trim().min(1).max(120).default("</Muaz> — Software Engineer"),
   metaDescription: z.string().trim().max(300).optional().or(z.literal("")).transform((v) => v || undefined),
   favicon: z.string().trim().max(200).optional().or(z.literal("")).transform((v) => v || undefined),
   footerContent: z.string().trim().optional().transform((v) => v || undefined),

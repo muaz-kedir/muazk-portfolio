@@ -101,7 +101,7 @@ describe("portfolio assistant context", () => {
   });
 
   it("answers common portfolio questions instantly from published data", () => {
-    expect(getPortfolioQuickAnswer("Who is Mukti?", portfolio)).toContain(
+    expect(getPortfolioQuickAnswer("Who is </Muaz>?", portfolio)).toContain(
       "Muktar Abdulkader"
     );
     expect(getPortfolioQuickAnswer("What technologies does he use?", portfolio)).toContain(
@@ -119,7 +119,7 @@ describe("portfolio assistant context", () => {
   });
 
   it("does not include hidden About information in instant answers", () => {
-    const answer = getPortfolioQuickAnswer("Who is Mukti?", {
+    const answer = getPortfolioQuickAnswer("Who is </Muaz>?", {
       ...portfolio,
       profile: { ...portfolio.profile, aboutVisible: false },
     });

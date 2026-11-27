@@ -23,7 +23,7 @@ export async function sendContactNotification(args: {
   }
   try {
     const resend = new Resend(apiKey);
-    const from = args.from ?? "Mukti Portfolio <onboarding@resend.dev>";
+    const from = args.from ?? "</Muaz> Portfolio <onboarding@resend.dev>";
     const res = await resend.emails.send({
       from,
       to: args.to,

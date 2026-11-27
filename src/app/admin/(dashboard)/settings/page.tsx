@@ -20,7 +20,7 @@ export default async function AdminSettingsPage() {
   });
 
   const initial = {
-    siteTitle: settings?.siteTitle ?? "Mukti — Software Engineer",
+    siteTitle: settings?.siteTitle ?? "</Muaz> — Software Engineer",
     metaDescription: settings?.metaDescription ?? null,
     favicon: settings?.favicon ?? "/favicon.ico",
     footerContent: settings?.footerContent ?? null,

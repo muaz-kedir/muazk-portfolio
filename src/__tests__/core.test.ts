@@ -156,7 +156,7 @@ describe("initials", () => {
   });
 
   it("returns one initial for a single name", () => {
-    expect(initials("Mukti")).toBe("M");
+    expect(initials("</Muaz>")).toBe("<");
   });
 });
 
@@ -207,7 +207,7 @@ beforeAll(() => {
 });
 
 describe("JWT sessions", () => {
-  const admin = { id: "abc123", email: "admin@example.com", name: "Mukti" };
+  const admin = { id: "abc123", email: "admin@example.com", name: "</Muaz>" };
 
   it("signs and verifies a valid session", async () => {
     const token = await signSession(admin);

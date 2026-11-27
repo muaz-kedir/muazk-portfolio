@@ -7,10 +7,15 @@
 import "dotenv/config";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "../src/generated/prisma/client.js";
+import { Pool } from "pg";
 import { hashPassword } from "../src/lib/auth/password.js";
 
+const pool = new Pool({
+  connectionString: process.env.DATABASE_URL!,
+  connectionTimeoutMillis: 30000,
+});
 const prisma = new PrismaClient({
-  adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL! }),
+  adapter: new PrismaPg(pool),
 });
 
 function arg(name: string): string | undefined {
@@ -33,7 +38,7 @@ async function main() {
     console.log(`Updated password for admin: ${email}`);
   } else {
     await prisma.admin.create({
-      data: { email, passwordHash: await hashPassword(password), name: "Mukti" },
+      data: { email, passwordHash: await hashPassword(password), name: "</Muaz>" },
     });
     console.log(`Created admin: ${email}`);
   }

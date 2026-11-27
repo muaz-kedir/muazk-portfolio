@@ -103,7 +103,7 @@ export function SiteHeader() {
             <span className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-accent/25 bg-accent/15 text-accent shadow-[0_0_14px_rgb(var(--accent-rgb)/0.2)] transition-all duration-300 group-hover:-rotate-6 group-hover:scale-105 group-hover:bg-accent/25 group-hover:shadow-[0_0_22px_rgb(var(--accent-rgb)/0.5)]">
               <Icon name="Sparkles" className="h-4 w-4" />
             </span>
-            <span className="text-gradient">Mukti</span>
+            <span className="text-gradient">{"</Muaz>"}</span>
           </Link>
 
           {/* Desktop nav */}

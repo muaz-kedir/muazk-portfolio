@@ -23,7 +23,7 @@ async function main() {
     await prisma.admin.create({
       data: {
         email: adminEmail,
-        name: "Mukti",
+        name: "</Muaz>",
         passwordHash: await hashPassword(pw),
       },
     });
@@ -39,13 +39,13 @@ async function main() {
   if (!(await prisma.profile.findFirst())) {
     await prisma.profile.create({
       data: {
-        name: "Mukti",
+        name: "</Muaz>",
         title: "Software Engineer | Full-Stack Developer",
         eyebrow: "SOFTWARE ENGINEER & DEVELOPER",
         heroHeadline: "Building Digital Products That Solve Real Problems.",
         heroDescription:
           "I develop thoughtful web and mobile applications by combining clean engineering, practical architecture, and user-centered design.",
-        bio: "I'm Mukti, a software engineer and student passionate about building practical digital products that solve real-world problems. I enjoy developing web and mobile applications, designing reliable application architectures, and creating intuitive user experiences.",
+        bio: "I'm </Muaz>, a software engineer and student passionate about building practical digital products that solve real-world problems. I enjoy developing web and mobile applications, designing reliable application architectures, and creating intuitive user experiences.",
         interests:
           "Web development, mobile development, application architecture, and developer experience.",
         approach:
@@ -68,10 +68,10 @@ async function main() {
   if (!(await prisma.siteSettings.findFirst())) {
     await prisma.siteSettings.create({
       data: {
-        siteTitle: "Mukti — Software Engineer",
+        siteTitle: "</Muaz> — Software Engineer",
         metaDescription:
-          "Mukti is a software engineer and full-stack developer building web and mobile applications. Explore projects, skills, and ways to collaborate.",
-        footerContent: "Mukti — Software Engineer. Built with Next.js.",
+          "</Muaz> is a software engineer and full-stack developer building web and mobile applications. Explore projects, skills, and ways to collaborate.",
+        footerContent: "</Muaz> — Software Engineer. Built with Next.js.",
         contactEmail: "hello@example.com",
         themeAccent: "blue",
         cvVisible: false,
